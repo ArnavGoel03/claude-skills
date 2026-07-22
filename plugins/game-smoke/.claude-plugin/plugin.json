@@ -2,5 +2,6 @@
   "name": "game-smoke",
   "description": "Headless smoke-testing for browser games and canvas/WebGL apps: debug-hook harness, seeded determinism, state-machine checks, screenshot verification.",
   "version": "0.1.0",
-  "author": { "name": "Arnav Goel" }
+  "author": { "name": "Arnav Goel", "url": "https://arnavgoel.dev" },
+  "homepage": "https://github.com/ArnavGoel03/claude-skills"
 }

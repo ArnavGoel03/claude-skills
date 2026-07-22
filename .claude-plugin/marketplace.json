@@ -1,6 +1,7 @@
 {
   "name": "arnav-skills",
-  "owner": { "name": "Arnav Goel" },
+  "description": "Skills distilled from shipping real software with AI agents: close the loop on automated code review, smoke-test browser games headlessly, and build anti-cheat leaderboards. Every failure case cited in them actually happened.",
+  "owner": { "name": "Arnav Goel", "url": "https://arnavgoel.dev" },
   "plugins": [
     {
       "name": "red-team-ledger",

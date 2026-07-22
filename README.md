@@ -1,5 +1,7 @@
 # arnav-skills
 
+By [Arnav Goel](https://arnavgoel.dev).
+
 Claude Code skills distilled from shipping real software with AI agents:
 a production macOS utility app, deployed web games with server-verified
 leaderboards, and a nightly AI red-team pipeline that had to learn to close
