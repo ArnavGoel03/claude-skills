@@ -1,0 +1,6 @@
+{
+  "name": "red-team-ledger",
+  "description": "Close the loop on automated code-review findings with a checked-in ledger: fix, decline with a reason, or mark stale. Silence is never a status.",
+  "version": "0.1.0",
+  "author": { "name": "Arnav Goel" }
+}

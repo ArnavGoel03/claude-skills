@@ -1,0 +1,6 @@
+{
+  "name": "server-verified-scores",
+  "description": "Anti-cheat leaderboards for deterministic browser games: the client submits an input trace, the server re-simulates with byte-exact shared physics and computes the score itself.",
+  "version": "0.1.0",
+  "author": { "name": "Arnav Goel" }
+}

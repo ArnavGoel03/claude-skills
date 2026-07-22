@@ -1,0 +1,21 @@
+{
+  "name": "arnav-skills",
+  "owner": { "name": "Arnav Goel" },
+  "plugins": [
+    {
+      "name": "red-team-ledger",
+      "source": "./plugins/red-team-ledger",
+      "description": "Close the loop on automated code-review findings: a checked-in ledger so AI red-team reports get fixed or declined with reasons, never silently re-reported."
+    },
+    {
+      "name": "game-smoke",
+      "source": "./plugins/game-smoke",
+      "description": "Headless smoke-testing for browser games and canvas/WebGL apps: debug-hook harness, seeded determinism, state-machine checks, screenshot verification."
+    },
+    {
+      "name": "server-verified-scores",
+      "source": "./plugins/server-verified-scores",
+      "description": "Anti-cheat leaderboards for deterministic browser games: client submits a seed plus input trace, the server re-simulates byte-exact and computes the score itself."
+    }
+  ]
+}
